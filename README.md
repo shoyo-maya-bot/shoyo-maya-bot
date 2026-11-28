@@ -176,6 +176,7 @@ flowchart TB
 |---|---|---|
 | 🔐 | [**doc-secret-scan**](https://github.com/shoyo-maya-bot/doc-secret-scan) | Excel・Word・PowerPoint に紛れたパスワード・API キー・個人情報を、隠しシートやコメントまで開いて見つける CLI。値は伏せ字で出し、SARIF で GitHub の code scanning に載せられる |
 | 🌙 | [**終電ウォーク**](https://shoyo-maya-bot.github.io/shuden-walk/) | 終電を逃した夜の帰り道を地図で下見。経路の近くの指定緊急避難場所（国土地理院のオープンデータ）を目印に、帰宅困難の備えをゲーム感覚で |
+| 🏇 | [**競馬AI 予想の記録**](https://github.com/shoyo-maya-bot/keiba-ai-record) | 予想AI（LightGBM）が発走前に公開した予想と答え合わせ。予想は最初のレース前に push し、コミット時刻と SHA-256 で後出しできない記録にしている |
 | 🧭 | [**読書海図 Reading Map**](https://github.com/shoyo-maya-bot/reading-map) | 読んだ技術記事をブラウザの中の AI で分類し、テーマを島にした学習マップにする Chrome 拡張。データは端末の外に出さない |
 
 ---
